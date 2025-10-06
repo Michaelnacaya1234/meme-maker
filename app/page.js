@@ -39,7 +39,7 @@ export default function Page() {
   const [aspect, setAspect] = useState(1);
   const presetImages = ["/images/G.png", "/images/gawgwa.png", "/images/me.png", "/images/mind.jpg","/images/army.jpg","/images/com.jpg","/images/com.jpg","/images/f.jpg"
     ,"/images/G.jpg","/images/l.jpg","/images/ok.jpg","/images/op.jpg","/images/sh.jpg","/images/sigm.jpg","/images/sigma.jpg","/images/tok.jpg","/images/willem.jpg"
-  ]; // from public/images
+  ];  // from public/images
   const uniquePresetImages = Array.from(new Set(presetImages));
 
   const canvasRef = useRef(null);
